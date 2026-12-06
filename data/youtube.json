@@ -6,8 +6,8 @@
       "channel": "พร้อม Channel",
       "published_at": "2023-08-17",
       "thumbnail": "https://i.ytimg.com/vi/CC7DZY4m2i8/mqdefault.jpg",
-      "views": 1038343,
-      "likes": 4389,
+      "views": 1040170,
+      "likes": 4393,
       "comments": 111
     },
     {
@@ -16,8 +16,8 @@
       "channel": "เทพลีลา",
       "published_at": "2025-05-29",
       "thumbnail": "https://i.ytimg.com/vi/iURJ96__WAY/mqdefault.jpg",
-      "views": 693765,
-      "likes": 12704,
+      "views": 693822,
+      "likes": 12705,
       "comments": 602
     },
     {
@@ -26,8 +26,8 @@
       "channel": "ปักหมุดชาแนล",
       "published_at": "2025-08-30",
       "thumbnail": "https://i.ytimg.com/vi/xdhgWLdxugo/mqdefault.jpg",
-      "views": 268354,
-      "likes": 7150,
+      "views": 268607,
+      "likes": 7152,
       "comments": 788
     },
     {
@@ -36,7 +36,7 @@
       "channel": "BBC News ไทย",
       "published_at": "2023-06-17",
       "thumbnail": "https://i.ytimg.com/vi/uMbsgOKjfas/mqdefault.jpg",
-      "views": 23261,
+      "views": 23337,
       "likes": 423,
       "comments": 40
     },
@@ -46,7 +46,7 @@
       "channel": "หนุ่ยอยากเล่า",
       "published_at": "2025-07-23",
       "thumbnail": "https://i.ytimg.com/vi/CJyVadWpNaM/mqdefault.jpg",
-      "views": 20900,
+      "views": 20914,
       "likes": 551,
       "comments": 22
     },
@@ -56,9 +56,19 @@
       "channel": "ThaiFranchiseCenter",
       "published_at": "2023-06-21",
       "thumbnail": "https://i.ytimg.com/vi/kb8R5C1QMXY/mqdefault.jpg",
-      "views": 13412,
+      "views": 13418,
       "likes": 218,
       "comments": 15
+    },
+    {
+      "id": "nvrzmBDdeKY",
+      "title": "สมาคมสุราท้องถิ่น-คราฟท์เบียร์ไทย ยื่นหนังสือ ‘ก้าวไกล’ ดัน ‘สุราก้าวหน้า’",
+      "channel": "เรื่องเล่าเช้านี้",
+      "published_at": "2023-05-27",
+      "thumbnail": "https://i.ytimg.com/vi/nvrzmBDdeKY/mqdefault.jpg",
+      "views": 12804,
+      "likes": 170,
+      "comments": 96
     },
     {
       "id": "AThHyfDHEUA",
@@ -66,7 +76,7 @@
       "channel": "Berm Kanyanan",
       "published_at": "2024-09-07",
       "thumbnail": "https://i.ytimg.com/vi/AThHyfDHEUA/mqdefault.jpg",
-      "views": 8092,
+      "views": 8094,
       "likes": 233,
       "comments": 13
     },
@@ -76,7 +86,7 @@
       "channel": "สุราไทย",
       "published_at": "2025-09-06",
       "thumbnail": "https://i.ytimg.com/vi/u7Dh3bTaJZ8/mqdefault.jpg",
-      "views": 5050,
+      "views": 5052,
       "likes": 61,
       "comments": 4
     },
@@ -91,22 +101,12 @@
       "comments": 10
     },
     {
-      "id": "PbDlwxQ_rhM",
-      "title": "สุ_ราชุมชน โรงเห_ล้าคูณ สร้างรายได้ 2,000 ขวด/เดือน l เกษตรกรไทย สร้างรายได้ Ep245",
-      "channel": "เกษตรกรไทย สร้างรายได้",
-      "published_at": "2023-08-14",
-      "thumbnail": "https://i.ytimg.com/vi/PbDlwxQ_rhM/mqdefault.jpg",
-      "views": 2014,
-      "likes": 56,
-      "comments": 5
-    },
-    {
       "id": "-461exuXGE4",
       "title": "ขึ้นสังเวียนครั้งแรก น็อคไหม ไปดู #สุราก้าวหน้า #สุราพื้นบ้าน #สังเวียน",
       "channel": "พาไป จุดจุดจุด",
       "published_at": "2023-09-11",
       "thumbnail": "https://i.ytimg.com/vi/-461exuXGE4/mqdefault.jpg",
-      "views": 1960,
+      "views": 1967,
       "likes": 0,
       "comments": 0
     },
@@ -131,6 +131,16 @@
       "comments": 1
     },
     {
+      "id": "yPG2EAgSm_Q",
+      "title": "จับตามกฏหมายใหม่ สุราชุมชน เหล้าสีทำได้ | Thailand Indepth",
+      "channel": "Indepth",
+      "published_at": "2025-02-13",
+      "thumbnail": "https://i.ytimg.com/vi/yPG2EAgSm_Q/mqdefault.jpg",
+      "views": 1043,
+      "likes": 13,
+      "comments": 0
+    },
+    {
       "id": "SOEvCoB7m_4",
       "title": "สุราพื้นบ้านไทย",
       "channel": "Nuchaพาเพลิน",
@@ -146,19 +156,9 @@
       "channel": "กับข้าว กับขี้เมา",
       "published_at": "2025-07-20",
       "thumbnail": "https://i.ytimg.com/vi/NorwBPL0olQ/mqdefault.jpg",
-      "views": 939,
+      "views": 941,
       "likes": 9,
       "comments": 2
-    },
-    {
-      "id": "ppe9PU6Srag",
-      "title": "Thai Village Spirit Compound for a village near Udon Thani, Isaan, Thailand with a belief in Spirits",
-      "channel": "Retired and Traveling in Isaan / Isan, Thailand.",
-      "published_at": "2026-05-25",
-      "thumbnail": "https://i.ytimg.com/vi/ppe9PU6Srag/mqdefault.jpg",
-      "views": 277,
-      "likes": 1,
-      "comments": 0
     },
     {
       "id": "v2YBQjw2vXM",
@@ -166,7 +166,7 @@
       "channel": "DOC_KK ",
       "published_at": "2025-07-04",
       "thumbnail": "https://i.ytimg.com/vi/v2YBQjw2vXM/mqdefault.jpg",
-      "views": 205,
+      "views": 206,
       "likes": 10,
       "comments": 0
     },
@@ -191,5 +191,5 @@
       "comments": 0
     }
   ],
-  "fetched_at": "2026-12-05T08:38:07.179108"
+  "fetched_at": "2026-12-06T08:23:33.480777"
 }
