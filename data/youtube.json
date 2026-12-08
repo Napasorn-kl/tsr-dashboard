@@ -1,22 +1,12 @@
 {
   "videos": [
     {
-      "id": "CC7DZY4m2i8",
-      "title": "#การตรวจสอบโปรไฟล์เฟสบุ๊คว่ามีการละเมิดกฎชุมชนหรือไม่ #reels #reelsสร้างรายได้",
-      "channel": "พร้อม Channel",
-      "published_at": "2023-08-17",
-      "thumbnail": "https://i.ytimg.com/vi/CC7DZY4m2i8/mqdefault.jpg",
-      "views": 1042449,
-      "likes": 4395,
-      "comments": 111
-    },
-    {
       "id": "iURJ96__WAY",
       "title": "รีวิวสุราพื้นบ้าน | เทพลีลา",
       "channel": "เทพลีลา",
       "published_at": "2025-05-29",
       "thumbnail": "https://i.ytimg.com/vi/iURJ96__WAY/mqdefault.jpg",
-      "views": 693860,
+      "views": 693932,
       "likes": 12704,
       "comments": 602
     },
@@ -26,8 +16,8 @@
       "channel": "ปักหมุดชาแนล",
       "published_at": "2025-08-30",
       "thumbnail": "https://i.ytimg.com/vi/xdhgWLdxugo/mqdefault.jpg",
-      "views": 268937,
-      "likes": 7153,
+      "views": 269226,
+      "likes": 7157,
       "comments": 788
     },
     {
@@ -36,8 +26,8 @@
       "channel": "เกษตรกรไทย สร้างรายได้",
       "published_at": "2023-08-16",
       "thumbnail": "https://i.ytimg.com/vi/GBrFW__hZWk/mqdefault.jpg",
-      "views": 95711,
-      "likes": 1514,
+      "views": 95772,
+      "likes": 1515,
       "comments": 104
     },
     {
@@ -46,7 +36,7 @@
       "channel": "BBC News ไทย",
       "published_at": "2023-06-17",
       "thumbnail": "https://i.ytimg.com/vi/uMbsgOKjfas/mqdefault.jpg",
-      "views": 23489,
+      "views": 23728,
       "likes": 423,
       "comments": 40
     },
@@ -56,7 +46,7 @@
       "channel": "หนุ่ยอยากเล่า",
       "published_at": "2025-07-23",
       "thumbnail": "https://i.ytimg.com/vi/CJyVadWpNaM/mqdefault.jpg",
-      "views": 20930,
+      "views": 20962,
       "likes": 551,
       "comments": 22
     },
@@ -66,7 +56,7 @@
       "channel": "ThaiFranchiseCenter",
       "published_at": "2023-06-21",
       "thumbnail": "https://i.ytimg.com/vi/kb8R5C1QMXY/mqdefault.jpg",
-      "views": 13433,
+      "views": 13444,
       "likes": 218,
       "comments": 15
     },
@@ -81,12 +71,22 @@
       "comments": 96
     },
     {
+      "id": "eXzFJhHwfuw",
+      "title": "เหล้าชุมชนตื่นตัวผลิตรับ กม.\"สุราก้าวหน้า\" | วันใหม่ ไทยพีบีเอส | 6 มิ.ย. 66",
+      "channel": "Thai PBS",
+      "published_at": "2023-06-06",
+      "thumbnail": "https://i.ytimg.com/vi/eXzFJhHwfuw/mqdefault.jpg",
+      "views": 8716,
+      "likes": 61,
+      "comments": 16
+    },
+    {
       "id": "AThHyfDHEUA",
       "title": "สุราชุมชน / ขี้เมาเล่าให้ฟัง Ep. 103",
       "channel": "Berm Kanyanan",
       "published_at": "2024-09-07",
       "thumbnail": "https://i.ytimg.com/vi/AThHyfDHEUA/mqdefault.jpg",
-      "views": 8102,
+      "views": 8104,
       "likes": 233,
       "comments": 13
     },
@@ -101,22 +101,12 @@
       "comments": 10
     },
     {
-      "id": "PbDlwxQ_rhM",
-      "title": "สุ_ราชุมชน โรงเห_ล้าคูณ สร้างรายได้ 2,000 ขวด/เดือน l เกษตรกรไทย สร้างรายได้ Ep245",
-      "channel": "เกษตรกรไทย สร้างรายได้",
-      "published_at": "2023-08-14",
-      "thumbnail": "https://i.ytimg.com/vi/PbDlwxQ_rhM/mqdefault.jpg",
-      "views": 2017,
-      "likes": 56,
-      "comments": 5
-    },
-    {
       "id": "-461exuXGE4",
       "title": "ขึ้นสังเวียนครั้งแรก น็อคไหม ไปดู #สุราก้าวหน้า #สุราพื้นบ้าน #สังเวียน",
       "channel": "พาไป จุดจุดจุด",
       "published_at": "2023-09-11",
       "thumbnail": "https://i.ytimg.com/vi/-461exuXGE4/mqdefault.jpg",
-      "views": 1974,
+      "views": 1977,
       "likes": 0,
       "comments": 0
     },
@@ -131,12 +121,22 @@
       "comments": 2
     },
     {
+      "id": "Bt5SAe2SmmE",
+      "title": "โอกาสของผู้ประกอบการสุราชุมชน คราฟต์เบียร์ทั่วไทยใกล้เป็นจริง | SPRiNG สรุปให้",
+      "channel": "Spring News",
+      "published_at": "2025-05-14",
+      "thumbnail": "https://i.ytimg.com/vi/Bt5SAe2SmmE/mqdefault.jpg",
+      "views": 1553,
+      "likes": 27,
+      "comments": 3
+    },
+    {
       "id": "g9NkWmS3-Gw",
       "title": "AP Law 110 ทำความรู้จักกับกฎหมายสุราชุมชน",
       "channel": "AP Law Office Co., Ltd.",
       "published_at": "2025-02-18",
       "thumbnail": "https://i.ytimg.com/vi/g9NkWmS3-Gw/mqdefault.jpg",
-      "views": 1480,
+      "views": 1481,
       "likes": 10,
       "comments": 0
     },
@@ -146,7 +146,7 @@
       "channel": "ลั้ลลาพาเที่ยว",
       "published_at": "2025-12-24",
       "thumbnail": "https://i.ytimg.com/vi/KuuqeAoW49U/mqdefault.jpg",
-      "views": 1398,
+      "views": 1400,
       "likes": 32,
       "comments": 1
     },
@@ -156,9 +156,19 @@
       "channel": "Nuchaพาเพลิน",
       "published_at": "2023-08-05",
       "thumbnail": "https://i.ytimg.com/vi/SOEvCoB7m_4/mqdefault.jpg",
-      "views": 1040,
+      "views": 1041,
       "likes": 10,
       "comments": 1
+    },
+    {
+      "id": "O3bGryGB2Mo",
+      "title": "The Fanta Drinking Spirits of Thailand",
+      "channel": "World Wide Weird",
+      "published_at": "2024-02-18",
+      "thumbnail": "https://i.ytimg.com/vi/O3bGryGB2Mo/mqdefault.jpg",
+      "views": 636,
+      "likes": 14,
+      "comments": 0
     },
     {
       "id": "a_5Arr13P_E",
@@ -178,6 +188,16 @@
       "thumbnail": "https://i.ytimg.com/vi/v2YBQjw2vXM/mqdefault.jpg",
       "views": 207,
       "likes": 10,
+      "comments": 0
+    },
+    {
+      "id": "ssao1E8-kwM",
+      "title": "Healing with Spirits: Traditional Herbal Elixirs -  Healing is the New Luxury with Amazing Thailand",
+      "channel": "Wonderfruit",
+      "published_at": "2026-04-17",
+      "thumbnail": "https://i.ytimg.com/vi/ssao1E8-kwM/mqdefault.jpg",
+      "views": 114,
+      "likes": 1,
       "comments": 0
     },
     {
@@ -201,5 +221,5 @@
       "comments": 0
     }
   ],
-  "fetched_at": "2026-12-07T09:14:39.729214"
+  "fetched_at": "2026-12-08T11:29:41.771703"
 }
