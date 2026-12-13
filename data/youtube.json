@@ -6,7 +6,7 @@
       "channel": "เทพลีลา",
       "published_at": "2025-05-29",
       "thumbnail": "https://i.ytimg.com/vi/iURJ96__WAY/mqdefault.jpg",
-      "views": 694260,
+      "views": 694328,
       "likes": 12706,
       "comments": 602
     },
@@ -16,19 +16,9 @@
       "channel": "ปักหมุดชาแนล",
       "published_at": "2025-08-30",
       "thumbnail": "https://i.ytimg.com/vi/xdhgWLdxugo/mqdefault.jpg",
-      "views": 270151,
-      "likes": 7164,
+      "views": 270502,
+      "likes": 7167,
       "comments": 788
-    },
-    {
-      "id": "GBrFW__hZWk",
-      "title": "เทคนิคการกลั่นเหล้า สุราชุมชน สร้างรายได้ให้ชุมชน l ชมสวนเกษตรกรไทย Ep257",
-      "channel": "เกษตรกรไทย สร้างรายได้",
-      "published_at": "2023-08-16",
-      "thumbnail": "https://i.ytimg.com/vi/GBrFW__hZWk/mqdefault.jpg",
-      "views": 95988,
-      "likes": 1516,
-      "comments": 104
     },
     {
       "id": "a5LRMyHT5yc",
@@ -36,9 +26,19 @@
       "channel": "ข่าวช่องวัน - one news",
       "published_at": "2022-11-02",
       "thumbnail": "https://i.ytimg.com/vi/a5LRMyHT5yc/mqdefault.jpg",
-      "views": 31381,
+      "views": 31387,
       "likes": 776,
       "comments": 33
+    },
+    {
+      "id": "f-5lPpVmGD8",
+      "title": "LIVE! #พิธา - เท่าพิภพ ต้อนรับนายกสมาคมสุราท้องถิ่นไทย-สมาคมฯคราฟท์เบียร์",
+      "channel": "VOICE TV",
+      "published_at": "2023-05-26",
+      "thumbnail": "https://i.ytimg.com/vi/f-5lPpVmGD8/mqdefault.jpg",
+      "views": 30768,
+      "likes": 724,
+      "comments": 96
     },
     {
       "id": "uMbsgOKjfas",
@@ -46,7 +46,7 @@
       "channel": "BBC News ไทย",
       "published_at": "2023-06-17",
       "thumbnail": "https://i.ytimg.com/vi/uMbsgOKjfas/mqdefault.jpg",
-      "views": 24917,
+      "views": 25194,
       "likes": 424,
       "comments": 40
     },
@@ -56,9 +56,19 @@
       "channel": "หนุ่ยอยากเล่า",
       "published_at": "2025-07-23",
       "thumbnail": "https://i.ytimg.com/vi/CJyVadWpNaM/mqdefault.jpg",
-      "views": 21616,
-      "likes": 583,
-      "comments": 23
+      "views": 21995,
+      "likes": 597,
+      "comments": 24
+    },
+    {
+      "id": "G2i0mXZXoBQ",
+      "title": "ธุรกิจสุราไทย ตัวร้ายในสังคมจริงหรอ?! | Torpenguin",
+      "channel": "Torpenguin",
+      "published_at": "2025-02-09",
+      "thumbnail": "https://i.ytimg.com/vi/G2i0mXZXoBQ/mqdefault.jpg",
+      "views": 15328,
+      "likes": 316,
+      "comments": 31
     },
     {
       "id": "kb8R5C1QMXY",
@@ -66,19 +76,9 @@
       "channel": "ThaiFranchiseCenter",
       "published_at": "2023-06-21",
       "thumbnail": "https://i.ytimg.com/vi/kb8R5C1QMXY/mqdefault.jpg",
-      "views": 13501,
-      "likes": 218,
+      "views": 13515,
+      "likes": 219,
       "comments": 15
-    },
-    {
-      "id": "nvrzmBDdeKY",
-      "title": "สมาคมสุราท้องถิ่น-คราฟท์เบียร์ไทย ยื่นหนังสือ ‘ก้าวไกล’ ดัน ‘สุราก้าวหน้า’",
-      "channel": "เรื่องเล่าเช้านี้",
-      "published_at": "2023-05-27",
-      "thumbnail": "https://i.ytimg.com/vi/nvrzmBDdeKY/mqdefault.jpg",
-      "views": 12804,
-      "likes": 170,
-      "comments": 96
     },
     {
       "id": "eXzFJhHwfuw",
@@ -86,7 +86,7 @@
       "channel": "Thai PBS",
       "published_at": "2023-06-06",
       "thumbnail": "https://i.ytimg.com/vi/eXzFJhHwfuw/mqdefault.jpg",
-      "views": 8718,
+      "views": 8720,
       "likes": 61,
       "comments": 16
     },
@@ -96,7 +96,7 @@
       "channel": "Berm Kanyanan",
       "published_at": "2024-09-07",
       "thumbnail": "https://i.ytimg.com/vi/AThHyfDHEUA/mqdefault.jpg",
-      "views": 8113,
+      "views": 8118,
       "likes": 233,
       "comments": 13
     },
@@ -111,6 +111,26 @@
       "comments": 10
     },
     {
+      "id": "Jhe2ag-Usv8",
+      "title": "สุราชุมชนพร้อมโตต่อ",
+      "channel": "Decode",
+      "published_at": "2025-01-26",
+      "thumbnail": "https://i.ytimg.com/vi/Jhe2ag-Usv8/mqdefault.jpg",
+      "views": 5115,
+      "likes": 113,
+      "comments": 9
+    },
+    {
+      "id": "tXMMC4Z6-I0",
+      "title": "สุรากลั่นชุมชน ต้นตำรับจากเชียงราย",
+      "channel": "ตุ้ยนุ้ยตะลุยแดก",
+      "published_at": "2025-06-24",
+      "thumbnail": "https://i.ytimg.com/vi/tXMMC4Z6-I0/mqdefault.jpg",
+      "views": 2721,
+      "likes": 74,
+      "comments": 1
+    },
+    {
       "id": "OM_VZGojusQ",
       "title": "พิธา ลิ้มเจริญรัตน์ \"ก้าวไกล\" x สมาคมสุราท้องถิ่นไทย x ประธานเครือข่ายสุรา x สมาคมคราฟท์เบียร์",
       "channel": "theREPUBLIC",
@@ -121,34 +141,14 @@
       "comments": 10
     },
     {
-      "id": "PbDlwxQ_rhM",
-      "title": "สุ_ราชุมชน โรงเห_ล้าคูณ สร้างรายได้ 2,000 ขวด/เดือน l เกษตรกรไทย สร้างรายได้ Ep245",
-      "channel": "เกษตรกรไทย สร้างรายได้",
-      "published_at": "2023-08-14",
-      "thumbnail": "https://i.ytimg.com/vi/PbDlwxQ_rhM/mqdefault.jpg",
-      "views": 2032,
-      "likes": 56,
-      "comments": 5
-    },
-    {
       "id": "-461exuXGE4",
       "title": "ขึ้นสังเวียนครั้งแรก น็อคไหม ไปดู #สุราก้าวหน้า #สุราพื้นบ้าน #สังเวียน",
       "channel": "พาไป จุดจุดจุด",
       "published_at": "2023-09-11",
       "thumbnail": "https://i.ytimg.com/vi/-461exuXGE4/mqdefault.jpg",
-      "views": 1989,
+      "views": 1991,
       "likes": 0,
       "comments": 0
-    },
-    {
-      "id": "-OncKGJM2wg",
-      "title": "Why Is Red Fanta A Hit With Thai Spirits?",
-      "channel": "The Smart Local Thailand",
-      "published_at": "2023-05-23",
-      "thumbnail": "https://i.ytimg.com/vi/-OncKGJM2wg/mqdefault.jpg",
-      "views": 1573,
-      "likes": 38,
-      "comments": 2
     },
     {
       "id": "Bt5SAe2SmmE",
@@ -156,7 +156,7 @@
       "channel": "Spring News",
       "published_at": "2025-05-14",
       "thumbnail": "https://i.ytimg.com/vi/Bt5SAe2SmmE/mqdefault.jpg",
-      "views": 1565,
+      "views": 1568,
       "likes": 27,
       "comments": 3
     },
@@ -166,7 +166,7 @@
       "channel": "ลั้ลลาพาเที่ยว",
       "published_at": "2025-12-24",
       "thumbnail": "https://i.ytimg.com/vi/KuuqeAoW49U/mqdefault.jpg",
-      "views": 1411,
+      "views": 1416,
       "likes": 32,
       "comments": 1
     },
@@ -191,13 +191,13 @@
       "comments": 1
     },
     {
-      "id": "v2YBQjw2vXM",
-      "title": "สุราชุมชน พ่อสวาท ขอนแก่น l DOC.KK",
-      "channel": "DOC_KK ",
-      "published_at": "2025-07-04",
-      "thumbnail": "https://i.ytimg.com/vi/v2YBQjw2vXM/mqdefault.jpg",
-      "views": 212,
-      "likes": 10,
+      "id": "a_5Arr13P_E",
+      "title": "นายกสมาคมสุราท้องถิ่นไทย ร่วมยินดี “ก้าวไกล”",
+      "channel": "WRN",
+      "published_at": "2023-05-26",
+      "thumbnail": "https://i.ytimg.com/vi/a_5Arr13P_E/mqdefault.jpg",
+      "views": 210,
+      "likes": 3,
       "comments": 0
     },
     {
@@ -208,16 +208,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ssao1E8-kwM/mqdefault.jpg",
       "views": 114,
       "likes": 1,
-      "comments": 0
-    },
-    {
-      "id": "tqw0zkH22P4",
-      "title": "มุมมองผู้ผลิตสุราท้องถิ่น",
-      "channel": "ThaiPBS North",
-      "published_at": "2023-06-07",
-      "thumbnail": "https://i.ytimg.com/vi/tqw0zkH22P4/mqdefault.jpg",
-      "views": 64,
-      "likes": 3,
       "comments": 0
     },
     {
@@ -241,5 +231,5 @@
       "comments": 0
     }
   ],
-  "fetched_at": "2026-12-12T15:12:42.935532"
+  "fetched_at": "2026-12-13T13:59:34.744660"
 }
