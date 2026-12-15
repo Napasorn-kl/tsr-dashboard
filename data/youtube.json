@@ -1,13 +1,23 @@
 {
   "videos": [
     {
+      "id": "CC7DZY4m2i8",
+      "title": "#การตรวจสอบโปรไฟล์เฟสบุ๊คว่ามีการละเมิดกฎชุมชนหรือไม่ #reels #reelsสร้างรายได้",
+      "channel": "พร้อม Channel",
+      "published_at": "2023-08-17",
+      "thumbnail": "https://i.ytimg.com/vi/CC7DZY4m2i8/mqdefault.jpg",
+      "views": 1060504,
+      "likes": 4435,
+      "comments": 111
+    },
+    {
       "id": "iURJ96__WAY",
       "title": "รีวิวสุราพื้นบ้าน | เทพลีลา",
       "channel": "เทพลีลา",
       "published_at": "2025-05-29",
       "thumbnail": "https://i.ytimg.com/vi/iURJ96__WAY/mqdefault.jpg",
-      "views": 694419,
-      "likes": 12705,
+      "views": 694560,
+      "likes": 12708,
       "comments": 602
     },
     {
@@ -16,8 +26,8 @@
       "channel": "ปักหมุดชาแนล",
       "published_at": "2025-08-30",
       "thumbnail": "https://i.ytimg.com/vi/xdhgWLdxugo/mqdefault.jpg",
-      "views": 270735,
-      "likes": 7170,
+      "views": 271034,
+      "likes": 7171,
       "comments": 789
     },
     {
@@ -26,7 +36,7 @@
       "channel": "ข่าวช่องวัน - one news",
       "published_at": "2022-11-02",
       "thumbnail": "https://i.ytimg.com/vi/a5LRMyHT5yc/mqdefault.jpg",
-      "views": 31392,
+      "views": 31394,
       "likes": 776,
       "comments": 33
     },
@@ -36,7 +46,7 @@
       "channel": "BBC News ไทย",
       "published_at": "2023-06-17",
       "thumbnail": "https://i.ytimg.com/vi/uMbsgOKjfas/mqdefault.jpg",
-      "views": 25289,
+      "views": 25512,
       "likes": 424,
       "comments": 40
     },
@@ -46,9 +56,9 @@
       "channel": "หนุ่ยอยากเล่า",
       "published_at": "2025-07-23",
       "thumbnail": "https://i.ytimg.com/vi/CJyVadWpNaM/mqdefault.jpg",
-      "views": 22572,
-      "likes": 608,
-      "comments": 24
+      "views": 22850,
+      "likes": 612,
+      "comments": 23
     },
     {
       "id": "kb8R5C1QMXY",
@@ -56,7 +66,7 @@
       "channel": "ThaiFranchiseCenter",
       "published_at": "2023-06-21",
       "thumbnail": "https://i.ytimg.com/vi/kb8R5C1QMXY/mqdefault.jpg",
-      "views": 13536,
+      "views": 13553,
       "likes": 220,
       "comments": 15
     },
@@ -71,34 +81,14 @@
       "comments": 96
     },
     {
-      "id": "eXzFJhHwfuw",
-      "title": "เหล้าชุมชนตื่นตัวผลิตรับ กม.\"สุราก้าวหน้า\" | วันใหม่ ไทยพีบีเอส | 6 มิ.ย. 66",
-      "channel": "Thai PBS",
-      "published_at": "2023-06-06",
-      "thumbnail": "https://i.ytimg.com/vi/eXzFJhHwfuw/mqdefault.jpg",
-      "views": 8721,
-      "likes": 61,
-      "comments": 16
-    },
-    {
       "id": "AThHyfDHEUA",
       "title": "สุราชุมชน / ขี้เมาเล่าให้ฟัง Ep. 103",
       "channel": "Berm Kanyanan",
       "published_at": "2024-09-07",
       "thumbnail": "https://i.ytimg.com/vi/AThHyfDHEUA/mqdefault.jpg",
-      "views": 8118,
+      "views": 8121,
       "likes": 233,
       "comments": 13
-    },
-    {
-      "id": "Q2s6kMcUrQs",
-      "title": "DAMN EXPO 2025 งานคราฟต์เบียร์ สุราชุมชนที่ยิ่งใหญ่ที่สุด !! | Torpenguin",
-      "channel": "Torpenguin",
-      "published_at": "2025-04-06",
-      "thumbnail": "https://i.ytimg.com/vi/Q2s6kMcUrQs/mqdefault.jpg",
-      "views": 5178,
-      "likes": 96,
-      "comments": 10
     },
     {
       "id": "OM_VZGojusQ",
@@ -116,7 +106,7 @@
       "channel": "เกษตรกรไทย สร้างรายได้",
       "published_at": "2023-08-14",
       "thumbnail": "https://i.ytimg.com/vi/PbDlwxQ_rhM/mqdefault.jpg",
-      "views": 2032,
+      "views": 2033,
       "likes": 56,
       "comments": 5
     },
@@ -126,29 +116,9 @@
       "channel": "พาไป จุดจุดจุด",
       "published_at": "2023-09-11",
       "thumbnail": "https://i.ytimg.com/vi/-461exuXGE4/mqdefault.jpg",
-      "views": 1992,
+      "views": 1994,
       "likes": 0,
       "comments": 0
-    },
-    {
-      "id": "-OncKGJM2wg",
-      "title": "Why Is Red Fanta A Hit With Thai Spirits?",
-      "channel": "The Smart Local Thailand",
-      "published_at": "2023-05-23",
-      "thumbnail": "https://i.ytimg.com/vi/-OncKGJM2wg/mqdefault.jpg",
-      "views": 1574,
-      "likes": 38,
-      "comments": 2
-    },
-    {
-      "id": "Bt5SAe2SmmE",
-      "title": "โอกาสของผู้ประกอบการสุราชุมชน คราฟต์เบียร์ทั่วไทยใกล้เป็นจริง | SPRiNG สรุปให้",
-      "channel": "Spring News",
-      "published_at": "2025-05-14",
-      "thumbnail": "https://i.ytimg.com/vi/Bt5SAe2SmmE/mqdefault.jpg",
-      "views": 1573,
-      "likes": 27,
-      "comments": 3
     },
     {
       "id": "g9NkWmS3-Gw",
@@ -156,7 +126,7 @@
       "channel": "AP Law Office Co., Ltd.",
       "published_at": "2025-02-18",
       "thumbnail": "https://i.ytimg.com/vi/g9NkWmS3-Gw/mqdefault.jpg",
-      "views": 1488,
+      "views": 1490,
       "likes": 10,
       "comments": 0
     },
@@ -166,7 +136,7 @@
       "channel": "ลั้ลลาพาเที่ยว",
       "published_at": "2025-12-24",
       "thumbnail": "https://i.ytimg.com/vi/KuuqeAoW49U/mqdefault.jpg",
-      "views": 1416,
+      "views": 1418,
       "likes": 32,
       "comments": 1
     },
@@ -176,7 +146,7 @@
       "channel": "Nuchaพาเพลิน",
       "published_at": "2023-08-05",
       "thumbnail": "https://i.ytimg.com/vi/SOEvCoB7m_4/mqdefault.jpg",
-      "views": 1041,
+      "views": 1047,
       "likes": 10,
       "comments": 1
     },
@@ -191,6 +161,16 @@
       "comments": 1
     },
     {
+      "id": "ppe9PU6Srag",
+      "title": "Thai Village Spirit Compound for a village near Udon Thani, Isaan, Thailand with a belief in Spirits",
+      "channel": "Retired and Traveling in Isaan / Isan, Thailand.",
+      "published_at": "2026-05-25",
+      "thumbnail": "https://i.ytimg.com/vi/ppe9PU6Srag/mqdefault.jpg",
+      "views": 277,
+      "likes": 1,
+      "comments": 0
+    },
+    {
       "id": "v2YBQjw2vXM",
       "title": "สุราชุมชน พ่อสวาท ขอนแก่น l DOC.KK",
       "channel": "DOC_KK ",
@@ -198,16 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/v2YBQjw2vXM/mqdefault.jpg",
       "views": 213,
       "likes": 10,
-      "comments": 0
-    },
-    {
-      "id": "ssao1E8-kwM",
-      "title": "Healing with Spirits: Traditional Herbal Elixirs -  Healing is the New Luxury with Amazing Thailand",
-      "channel": "Wonderfruit",
-      "published_at": "2026-04-17",
-      "thumbnail": "https://i.ytimg.com/vi/ssao1E8-kwM/mqdefault.jpg",
-      "views": 114,
-      "likes": 1,
       "comments": 0
     },
     {
@@ -241,5 +211,5 @@
       "comments": 0
     }
   ],
-  "fetched_at": "2026-12-14T15:01:37.637555"
+  "fetched_at": "2026-12-15T19:55:23.117099"
 }
