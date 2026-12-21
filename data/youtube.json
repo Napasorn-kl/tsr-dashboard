@@ -6,8 +6,8 @@
       "channel": "พร้อม Channel",
       "published_at": "2023-08-17",
       "thumbnail": "https://i.ytimg.com/vi/CC7DZY4m2i8/mqdefault.jpg",
-      "views": 1066734,
-      "likes": 4448,
+      "views": 1068118,
+      "likes": 4452,
       "comments": 111
     },
     {
@@ -16,8 +16,8 @@
       "channel": "เทพลีลา",
       "published_at": "2025-05-29",
       "thumbnail": "https://i.ytimg.com/vi/iURJ96__WAY/mqdefault.jpg",
-      "views": 695069,
-      "likes": 12710,
+      "views": 695222,
+      "likes": 12711,
       "comments": 602
     },
     {
@@ -26,8 +26,8 @@
       "channel": "ปักหมุดชาแนล",
       "published_at": "2025-08-30",
       "thumbnail": "https://i.ytimg.com/vi/xdhgWLdxugo/mqdefault.jpg",
-      "views": 272244,
-      "likes": 7187,
+      "views": 272492,
+      "likes": 7191,
       "comments": 788
     },
     {
@@ -36,7 +36,7 @@
       "channel": "เกษตรกรไทย สร้างรายได้",
       "published_at": "2023-08-16",
       "thumbnail": "https://i.ytimg.com/vi/GBrFW__hZWk/mqdefault.jpg",
-      "views": 96330,
+      "views": 96385,
       "likes": 1519,
       "comments": 104
     },
@@ -46,7 +46,7 @@
       "channel": "BBC News ไทย",
       "published_at": "2023-06-17",
       "thumbnail": "https://i.ytimg.com/vi/uMbsgOKjfas/mqdefault.jpg",
-      "views": 25867,
+      "views": 26010,
       "likes": 425,
       "comments": 40
     },
@@ -56,9 +56,9 @@
       "channel": "หนุ่ยอยากเล่า",
       "published_at": "2025-07-23",
       "thumbnail": "https://i.ytimg.com/vi/CJyVadWpNaM/mqdefault.jpg",
-      "views": 23133,
-      "likes": 621,
-      "comments": 23
+      "views": 23237,
+      "likes": 624,
+      "comments": 24
     },
     {
       "id": "kb8R5C1QMXY",
@@ -66,7 +66,7 @@
       "channel": "ThaiFranchiseCenter",
       "published_at": "2023-06-21",
       "thumbnail": "https://i.ytimg.com/vi/kb8R5C1QMXY/mqdefault.jpg",
-      "views": 13628,
+      "views": 13646,
       "likes": 220,
       "comments": 15
     },
@@ -96,7 +96,7 @@
       "channel": "Berm Kanyanan",
       "published_at": "2024-09-07",
       "thumbnail": "https://i.ytimg.com/vi/AThHyfDHEUA/mqdefault.jpg",
-      "views": 8132,
+      "views": 8141,
       "likes": 233,
       "comments": 13
     },
@@ -116,7 +116,7 @@
       "channel": "เกษตรกรไทย สร้างรายได้",
       "published_at": "2023-08-14",
       "thumbnail": "https://i.ytimg.com/vi/PbDlwxQ_rhM/mqdefault.jpg",
-      "views": 2038,
+      "views": 2041,
       "likes": 56,
       "comments": 5
     },
@@ -126,7 +126,7 @@
       "channel": "พาไป จุดจุดจุด",
       "published_at": "2023-09-11",
       "thumbnail": "https://i.ytimg.com/vi/-461exuXGE4/mqdefault.jpg",
-      "views": 1998,
+      "views": 2001,
       "likes": 0,
       "comments": 0
     },
@@ -146,7 +146,7 @@
       "channel": "ลั้ลลาพาเที่ยว",
       "published_at": "2025-12-24",
       "thumbnail": "https://i.ytimg.com/vi/KuuqeAoW49U/mqdefault.jpg",
-      "views": 1419,
+      "views": 1420,
       "likes": 32,
       "comments": 1
     },
@@ -211,5 +211,5 @@
       "comments": 0
     }
   ],
-  "fetched_at": "2026-12-20T05:47:38.251081"
+  "fetched_at": "2026-12-21T06:39:17.999190"
 }
